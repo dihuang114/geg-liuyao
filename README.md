@@ -2,11 +2,6 @@
 
 鸽阁六爻是一款完全免费的六爻排盘与卦例管理工具。拥有点击切换用神、记录反馈与回访、生成应期、卦例数据分析、按求测人与起卦方式筛选卦例、本地导出导入表格或JSON格式卦例等特色功能。
 
-## 1.0.2 更新
-
-- 修复卦盘「求测人」输入框右侧倒三角的位置。点击倒三角可在应用内弹窗中选取分组，输入姓名时分组列表不会自动弹出。
-- 选中分组后将姓名填入卦盘，已保存的卦例会自动保存修改。
-
 ## 主要功能
 
 - **排盘**支持六爻和梅花易数。可查看卦盘、用神与世应、十二长生、神煞及卦辞爻辞。
@@ -24,15 +19,16 @@
 
 | 平台 | 文件 | 使用方法 |
 | --- | --- | --- |
-| Windows x64 安装版 | `GEGLiuyao-1.0.2-Setup.exe` | 下载后运行安装程序 |
-| Windows x64 完整版 | `GEGLiuyao-1.0.2-Windows-x64.zip` | 解压整个压缩包，再运行 `Liuyao.exe` |
+| Windows | `GEGLiuyao-1.0.2-Windows.exe` | 下载并双击打开，需要 Microsoft Edge WebView2 Runtime |
 | 安卓正式版 | `GEGLiuyao-1.0.2-Android.apk` | 下载 APK 后在设备上打开安装 |
+
+旧 Windows 版的卦例和设置可通过「数据备份」导出，再在单文件版中用「数据恢复」导入。
 
 ## 问题反馈
 
 可以在本仓库的 **Issues** 提交反馈，也可以通过软件关于页联系。
 
-## 第三方开源项目与许可
+## 第三方组件与许可
 
 | 功能 | 项目 | 许可 |
 | --- | --- | --- |
@@ -43,6 +39,6 @@
 | 宋体字形 | Noto Serif SC（Adobe、Google） | SIL Open Font License 1.1 |
 | 安卓运行环境和文件分享 | Capacitor Core、Android、Filesystem、Share（Ionic / Drifty） | MIT |
 | 安卓兼容组件 | AndroidX（Android Open Source Project） | Apache License 2.0 |
-| Windows 桌面运行环境 | Electron | MIT |
+| Windows 桌面运行环境 | Microsoft Edge WebView2 | Microsoft 软件许可 |
 
 各平台所含组件的版权声明与许可全文可在「设置 → 关于 → 开源许可」查看。

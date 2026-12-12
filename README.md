@@ -19,8 +19,8 @@
 
 | 平台 | 文件 | 使用方法 |
 | --- | --- | --- |
-| Windows | `GEGLiuyao-1.0.2-Windows.exe` | 下载并双击打开，需要 Microsoft Edge WebView2 Runtime |
-| 安卓正式版 | `GEGLiuyao-1.0.2-Android.apk` | 下载 APK 后在设备上打开安装 |
+| Windows | `GEGLiuyao-1.0.3-Windows.exe` | 下载并双击打开，需要 Microsoft Edge WebView2 Runtime |
+| 安卓正式版 | `GEGLiuyao-1.0.3-Android.apk` | 下载 APK 后在设备上打开安装 |
 
 旧 Windows 版的卦例和设置可通过「数据备份」导出，再在单文件版中用「数据恢复」导入。
 
